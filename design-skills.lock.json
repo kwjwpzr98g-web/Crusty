@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "usage": "Development only. Initialize pinned submodules before using agent skills. Never run upstream scripts or send private data externally without review.",
+  "skills": [
+    {
+      "name": "thinkui",
+      "repository": "https://github.com/Dionisselami/thinkui",
+      "commit": "b94cbdfbdd30b872288116e4c2c68a4ed0b70e56",
+      "path": "skills/thinkui",
+      "entry": ".agents/skills/thinkui/SKILL.md"
+    },
+    {
+      "name": "anti-ui-slop",
+      "repository": "https://github.com/uizze/uizze",
+      "commit": "fc401e9e654cbafe427b0c98142fc8bccd0c4e7e",
+      "path": "skills/anti-ui-slop",
+      "entry": ".agents/skills/anti-ui-slop/SKILL.md"
+    },
+    {
+      "name": "taste-skill",
+      "repository": "https://github.com/Leonxlnx/taste-skill",
+      "commit": "952435f63acece7d2fcb4b4d3c1786c1c43603e0",
+      "path": "skills/taste-skill",
+      "entry": ".agents/skills/taste-skill/SKILL.md"
+    },
+    {
+      "name": "emil-design-eng",
+      "repository": "https://github.com/emilkowalski/skills",
+      "commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
+      "path": "skills/emil-design-eng",
+      "entry": ".agents/skills/emil-design-eng/SKILL.md"
+    },
+    {
+      "name": "web-design-guidelines",
+      "repository": "https://github.com/vercel-labs/agent-skills",
+      "commit": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
+      "path": "skills/web-design-guidelines",
+      "entry": ".agents/skills/web-design-guidelines/SKILL.md"
+    },
+    {
+      "name": "impeccable",
+      "repository": "https://github.com/pbakaus/impeccable",
+      "commit": "89dd7ea1627fa5a68fc528212293fa9e46ee8972",
+      "path": ".agents/skills/impeccable",
+      "entry": ".agents/skills/impeccable/SKILL.md"
+    },
+    {
+      "name": "make-interfaces-feel-better",
+      "repository": "https://github.com/jakubkrehel/make-interfaces-feel-better",
+      "commit": "6d9f2f1df10e8ce2ae1708598a73b0506fb98794",
+      "path": "skills/make-interfaces-feel-better",
+      "entry": ".agents/skills/make-interfaces-feel-better/SKILL.md"
+    }
+  ],
+  "thinkui": {
+    "endpoint": "https://thinkui.xyz/mcp",
+    "authentication": "OAuth or user-provided key; not configured by this commit"
+  }
+}

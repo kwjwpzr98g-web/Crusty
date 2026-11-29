@@ -1,0 +1,27 @@
+[submodule ".design-vendor/thinkui"]
+	path = .design-vendor/thinkui
+	url = https://github.com/Dionisselami/thinkui.git
+
+[submodule ".design-vendor/anti-ui-slop"]
+	path = .design-vendor/anti-ui-slop
+	url = https://github.com/uizze/uizze.git
+
+[submodule ".design-vendor/taste-skill"]
+	path = .design-vendor/taste-skill
+	url = https://github.com/Leonxlnx/taste-skill.git
+
+[submodule ".design-vendor/emil-design-eng"]
+	path = .design-vendor/emil-design-eng
+	url = https://github.com/emilkowalski/skills.git
+
+[submodule ".design-vendor/web-design-guidelines"]
+	path = .design-vendor/web-design-guidelines
+	url = https://github.com/vercel-labs/agent-skills.git
+
+[submodule ".design-vendor/impeccable"]
+	path = .design-vendor/impeccable
+	url = https://github.com/pbakaus/impeccable.git
+
+[submodule ".design-vendor/make-interfaces-feel-better"]
+	path = .design-vendor/make-interfaces-feel-better
+	url = https://github.com/jakubkrehel/make-interfaces-feel-better.git

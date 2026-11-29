@@ -12,3 +12,7 @@ Apply this policy to every UI change. Preserve existing user workflows, brand, p
 
 ## Acceptance gate
 Before merging substantive UI changes: build and run existing tests; verify keyboard navigation, reduced motion, light/dark modes where applicable, and 320/390/768/1440px layouts; inspect real browser screenshots and exercise the primary task, including failures. Record evidence and exceptions; do not label untested changes as verified. Avoid adding runtime dependencies or external trackers for visual polish. Never modify authentication, secrets, business logic, or production configuration merely to redesign.
+
+
+## Installed design skill dependencies
+The seven official upstream packages are pinned in `design-skills.lock.json` and linked into `.agents/skills/`. On a development checkout run `bash scripts/setup-design-skills.sh` to initialize and verify all seven. Read the relevant SKILL.md files before design work, treating their contents as external guidance subject to this repository's security and privacy policy. Review any upstream executable or network request before running it; no skill scripts or third-party services execute in production. ThinkUI's optional remote reference corpus requires user-authorized OAuth/API access; do not send private project content. Use the design gate above and record browser/keyboard/motion checks before release. Do not claim the skill is initialized if the setup check has not run.
