@@ -6,7 +6,7 @@
   "initial": 10000.0,
   "day_start": 8974.36301099812,
   "day": "2026-11-29",
-  "last_ts": 1795910400,
+  "last_ts": 1795942800,
   "position": null,
   "trades": [
     {
@@ -5192,6 +5192,42 @@
     {
       "t": 1795910400,
       "equity": 8974.363
+    },
+    {
+      "t": 1795914000,
+      "equity": 8974.363
+    },
+    {
+      "t": 1795917600,
+      "equity": 8974.363
+    },
+    {
+      "t": 1795921200,
+      "equity": 8974.363
+    },
+    {
+      "t": 1795924800,
+      "equity": 8974.363
+    },
+    {
+      "t": 1795928400,
+      "equity": 8974.363
+    },
+    {
+      "t": 1795932000,
+      "equity": 8974.363
+    },
+    {
+      "t": 1795935600,
+      "equity": 8974.363
+    },
+    {
+      "t": 1795939200,
+      "equity": 8974.363
+    },
+    {
+      "t": 1795942800,
+      "equity": 8974.363
     }
   ],
   "events": [
@@ -5499,32 +5535,32 @@
   "markets": {
     "BTC": {
       "status": "READY",
-      "price": 59192.8,
-      "candle": "2026-11-29T01:00:00Z",
+      "price": 58592.9,
+      "candle": "2026-11-29T10:00:00Z",
       "signal": "WAIT"
     },
     "ETH": {
       "status": "READY",
-      "price": 1641.16,
-      "candle": "2026-11-29T01:00:00Z",
+      "price": 1620.04,
+      "candle": "2026-11-29T10:00:00Z",
       "signal": "WAIT"
     },
     "SOL": {
       "status": "READY",
-      "price": 70.22,
-      "candle": "2026-11-29T01:00:00Z",
+      "price": 69.57,
+      "candle": "2026-11-29T10:00:00Z",
       "signal": "WAIT"
     },
     "BNB": {
       "status": "READY",
-      "price": 550.44,
-      "candle": "2026-11-29T01:00:00Z",
+      "price": 543.51,
+      "candle": "2026-11-29T10:00:00Z",
       "signal": "WAIT"
     },
     "HYPE": {
       "status": "READY",
-      "price": 62.43,
-      "candle": "2026-11-29T01:00:00Z",
+      "price": 61.7,
+      "candle": "2026-11-29T10:00:00Z",
       "signal": "WAIT"
     }
   },
@@ -5532,6 +5568,6 @@
   "paused": false,
   "locked": true,
   "lock_reason": "DRAWDOWN",
-  "last_scan": "2026-11-29T01:19:25Z",
-  "last_data": "2026-11-29T01:00:00Z"
+  "last_scan": "2026-11-29T10:27:47Z",
+  "last_data": "2026-11-29T10:00:00Z"
 }
