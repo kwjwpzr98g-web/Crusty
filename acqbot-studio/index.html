@@ -8,24 +8,25 @@
 <script defer src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
 <script defer src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
 <script defer src="./app.js"></script>
-<link rel="stylesheet" href="./style.css">
+<link rel="stylesheet" href="./style.css?v=studio-20261129b">
 </head><body>
-<header class="head"><div class="brand"><span class="logo">A</span><span>ACQBOT <b>STUDIO</b></span></div><div class="headright"><span class="chip">AEROSPACE PLATFORMS</span><span class="chip pale">Draft workspace</span></div></header>
-<main>
-<div class="hero"><div class="eyebrow">AFWERX / AEROSPACE PLATFORMS</div><h1>From export to<br><em>publication package.</em></h1><p>Import an AcqBot record. Generate a clean, public-facing SBIR/STTR topic and a separate SPN coordination draft. Review source fields, fill gaps, and download both.</p></div>
-<div class="steps"><span><b>01</b> Upload</span><span><b>02</b> Map fields</span><span><b>03</b> Draft</span><span><b>04</b> Review & export</span></div>
+<a class="skip" href="#main">Skip to workspace</a>
+<header class="head"><div class="brand"><span class="logo" aria-hidden="true">A</span><span>ACQBOT <b>STUDIO</b></span></div><div class="headright"><span class="org">Aerospace Platforms</span><span class="chip pale">Draft workspace</span></div></header>
+<main id="main" tabindex="-1">
+<div class="hero"><div><p class="eyebrow">Publication workspace</p><h1>Prepare a topic package</h1><p>Import the source, verify the fields, and review the public topic and SPN side by side.</p></div><div class="local-note"><span aria-hidden="true" class="local-dot"></span><span>Processed in your browser</span></div></div>
+<ol class="steps" aria-label="Workflow"><li><b>01</b> Import source</li><li><b>02</b> Verify fields</li><li><b>03</b> Review drafts</li><li><b>04</b> Export</li></ol>
 <div class="workspace">
 <section class="panel inputpanel">
 <div class="panelheading"><div><small>INTAKE / SOURCE</small><h2>Topic input</h2></div><button class="button soft sm" id="sample">Try sample</button></div>
 <div class="panelbody">
-<div class="drop" id="drop" tabindex="0" role="button" aria-label="Upload AcqBot export">
-<div class="uploadIcon">↥</div><h3>Drop your AcqBot export here</h3><p>Excel, CSV, PDF, JSON, TXT or Markdown</p><button id="browse" class="button dark">Choose file <span>↗</span></button><input id="file" type="file" hidden accept=".xls,.xlsx,.csv,.tsv,.pdf,.json,.txt,.md">
+<div class="drop" id="drop" role="group" aria-label="Upload AcqBot export">
+<div class="uploadIcon" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 16V4m-5 5 5-5 5 5M4 16v4h16v-4" stroke-linecap="round" stroke-linejoin="round"/></svg></div><h3>Drop your AcqBot export here</h3><p>Excel, CSV, PDF, JSON, TXT or Markdown</p><button id="browse" class="button dark">Choose file</button><input id="file" type="file" hidden accept=".xls,.xlsx,.csv,.tsv,.pdf,.json,.txt,.md">
 </div>
 <div id="filebar" class="filebar hidden"><span style="font-size:22px">▤</span><div><strong id="filename"></strong><span id="filemeta"></span></div><span id="topicscount"></span></div>
 <p id="message" class="message" aria-live="polite">Drafts are generated in your browser. Your file is not uploaded to the application server.</p>
 <div class="divider"></div>
 <div class="subheading"><div><small>RECORD / DETAILS</small><h2>Verify the source</h2></div><select id="recordPicker" aria-label="Select imported topic"><option value="0">New topic</option></select></div>
-<div class="seg" id="editTabs"><button data-edit="public" class="on">Public narrative</button><button data-edit="admin">SPN & coordination</button><button data-edit="raw">Extracted source</button></div>
+<div class="seg" id="editTabs" role="group" aria-label="Source field view"><button data-edit="public" class="on">Public narrative</button><button data-edit="admin">SPN & coordination</button><button data-edit="raw">Extracted source</button></div>
 <div id="publicFields" class="formgrid"></div><div id="adminFields" class="formgrid hidden"></div>
 <div id="rawPane" class="hidden"><label class="fieldlabel" for="raw">Source extract</label><textarea id="raw" readonly class="rawtext"></textarea></div>
 <div class="safety"><strong>Release control.</strong> Working drafts are not Distribution A approvals. Public release and DSIP publication still require the applicable PA, OPSEC, FDO, legal and contracting checks. This is an unrestricted-data prototype, not an authorized system for controlled or classified material.</div>
@@ -34,12 +35,12 @@
 <section class="panel previewpanel">
 <div class="panelheading"><div><small>OUTPUT / REVIEW</small><h2>Draft package</h2></div><span class="draftchip">WORKING DRAFT</span></div>
 <div class="panelbody">
-<div class="seg" id="previewTabs"><button data-preview="topic" class="on">Public topic</button><button data-preview="spn">SPN</button><button data-preview="review">QA checklist</button></div>
-<div id="paper" class="paper" contenteditable="true" spellcheck="true" role="textbox" aria-label="Editable document preview"></div>
+<div class="seg" id="previewTabs" role="group" aria-label="Draft preview view"><button data-preview="topic" class="on">Public topic</button><button data-preview="spn">SPN</button><button data-preview="review">QA checklist</button></div>
+<div id="paper" class="paper" contenteditable="true" spellcheck="true" role="textbox" aria-multiline="true" aria-label="Editable document preview"></div>
 <div id="review" class="review hidden"></div>
-<div class="previewfoot"><span class="dot"></span><span>Editable preview · changes to the current document are retained until the source changes</span></div>
+<div class="previewfoot"><span class="dot" aria-hidden="true"></span><span>Editable preview · changes to the current document are retained until the source changes</span></div>
 <div class="actions">
-<button class="button dark" id="download">Download Word draft ↓</button>
+<button class="button dark" id="download">Download Word draft</button>
 <button class="button" id="copy">Copy text</button>
 <button class="button" id="rebuild">Regenerate</button>
 <button class="button" id="both">Download both</button>

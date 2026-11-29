@@ -172,7 +172,7 @@ el('sample').addEventListener('click',sample);
 el('recordPicker').addEventListener('change',e=>{saveEdit();st.index=Number(e.target.value);fill();rebuild()});
 el('browse').addEventListener('click',e=>{e.stopPropagation();el('file').click()});
 el('file').addEventListener('change',e=>upload(e.target.files?.[0]));
-const zone=el('drop');zone.addEventListener('click',e=>{if(e.target.id!=='browse')el('file').click()});
+const zone=el('drop');zone.addEventListener('click',e=>{if(!e.target.closest('#browse')&&e.target.id!=='file')el('file').click()});
 zone.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();el('file').click()}});
 for(const type of ['dragover','dragenter'])zone.addEventListener(type,e=>{e.preventDefault();zone.classList.add('drag')});
 for(const type of ['dragleave','drop'])zone.addEventListener(type,e=>{e.preventDefault();zone.classList.remove('drag')});
