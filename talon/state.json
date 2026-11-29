@@ -5,8 +5,8 @@
   "peak": 10011.095846933435,
   "initial": 10000.0,
   "day_start": 8974.36301099812,
-  "day": "2026-11-28",
-  "last_ts": 1795892400,
+  "day": "2026-11-29",
+  "last_ts": 1795910400,
   "position": null,
   "trades": [
     {
@@ -5172,6 +5172,26 @@
     {
       "t": 1795892400,
       "equity": 8974.363
+    },
+    {
+      "t": 1795896000,
+      "equity": 8974.363
+    },
+    {
+      "t": 1795899600,
+      "equity": 8974.363
+    },
+    {
+      "t": 1795903200,
+      "equity": 8974.363
+    },
+    {
+      "t": 1795906800,
+      "equity": 8974.363
+    },
+    {
+      "t": 1795910400,
+      "equity": 8974.363
     }
   ],
   "events": [
@@ -5479,32 +5499,32 @@
   "markets": {
     "BTC": {
       "status": "READY",
-      "price": 59296.9,
-      "candle": "2026-11-28T20:00:00Z",
+      "price": 59192.8,
+      "candle": "2026-11-29T01:00:00Z",
       "signal": "WAIT"
     },
     "ETH": {
       "status": "READY",
-      "price": 1645.71,
-      "candle": "2026-11-28T20:00:00Z",
+      "price": 1641.16,
+      "candle": "2026-11-29T01:00:00Z",
       "signal": "WAIT"
     },
     "SOL": {
       "status": "READY",
-      "price": 70.49,
-      "candle": "2026-11-28T20:00:00Z",
+      "price": 70.22,
+      "candle": "2026-11-29T01:00:00Z",
       "signal": "WAIT"
     },
     "BNB": {
       "status": "READY",
-      "price": 549.99,
-      "candle": "2026-11-28T20:00:00Z",
+      "price": 550.44,
+      "candle": "2026-11-29T01:00:00Z",
       "signal": "WAIT"
     },
     "HYPE": {
       "status": "READY",
-      "price": 62.57,
-      "candle": "2026-11-28T20:00:00Z",
+      "price": 62.43,
+      "candle": "2026-11-29T01:00:00Z",
       "signal": "WAIT"
     }
   },
@@ -5512,6 +5532,6 @@
   "paused": false,
   "locked": true,
   "lock_reason": "DRAWDOWN",
-  "last_scan": "2026-11-28T20:08:25Z",
-  "last_data": "2026-11-28T20:00:00Z"
+  "last_scan": "2026-11-29T01:19:25Z",
+  "last_data": "2026-11-29T01:00:00Z"
 }
