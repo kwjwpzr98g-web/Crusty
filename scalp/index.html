@@ -53,7 +53,8 @@ body{background:var(--bg)}.panel{background:var(--card);border-radius:10px}.pane
 :where(button,a,input,select,textarea,summary,[tabindex]):focus-visible{outline:2px solid #647caa!important;outline-offset:3px}
 :where(button,summary,[role="button"]){touch-action:manipulation}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}:where(button,a,input,select,textarea,summary,[role="button"]){transition:none!important;animation:none!important}}
-</style></head><body><main>
+/* TALON Pro 2026-11-29b: terminal visual hierarchy */
+:root{--bg:#101b20;--card:#17272a;--edge:#374b46;--text:#e9f1ed;--dim:#b4c8bd;--mint:#9de4be}.panel{background:var(--card);border:1px solid var(--edge);border-radius:6px}.panel.hero{background:#1c302e;border-color:#4a6d5f}.top{border-bottom-color:var(--edge);padding:14px 0}.logo{letter-spacing:.08em}.pill{border-radius:4px}.label{font-size:12px;letter-spacing:.03em}.tiny{font-size:12px;color:var(--dim)}.number{font-size:30px;letter-spacing:-.04em}.number.big,.big{font-size:clamp(34px,7vw,48px)}.note{font-size:12px;border-radius:4px}table th{text-transform:none;color:var(--dim)}table td,table th{padding-block:10px}button{border-radius:6px;min-height:44px}button:active:not(:disabled){transform:scale(.98)}@media(max-width:600px){.panel{padding:14px}.grid{gap:10px}.number{font-size:25px}}@media(prefers-reduced-motion:reduce){button{transition:none!important;transform:none!important}}</style></head><body><main>
 <header class="top"><div><div class="logo">TALON <b>PRO</b></div><div class="eyebrow">SECOND-SCALE SIMULATION TERMINAL</div></div><div class="pill" id="connection">CONNECTING</div></header>
 <div class="note">PAPER ONLY · Two independent virtual strategies. Quotes are real; fills, profit and loss are simulations. Passive-maker fills are estimated using a trade-through proxy, not actual exchange queue execution. Public dashboard contains no trading credentials.</div>
 <div class="grid">
