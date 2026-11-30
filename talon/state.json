@@ -6,7 +6,7 @@
   "initial": 10000.0,
   "day_start": 8974.36301099812,
   "day": "2026-11-30",
-  "last_ts": 1795996800,
+  "last_ts": 1796032800,
   "position": null,
   "trades": [
     {
@@ -5288,6 +5288,46 @@
     {
       "t": 1795996800,
       "equity": 8974.363
+    },
+    {
+      "t": 1796000400,
+      "equity": 8974.363
+    },
+    {
+      "t": 1796004000,
+      "equity": 8974.363
+    },
+    {
+      "t": 1796007600,
+      "equity": 8974.363
+    },
+    {
+      "t": 1796011200,
+      "equity": 8974.363
+    },
+    {
+      "t": 1796014800,
+      "equity": 8974.363
+    },
+    {
+      "t": 1796018400,
+      "equity": 8974.363
+    },
+    {
+      "t": 1796022000,
+      "equity": 8974.363
+    },
+    {
+      "t": 1796025600,
+      "equity": 8974.363
+    },
+    {
+      "t": 1796029200,
+      "equity": 8974.363
+    },
+    {
+      "t": 1796032800,
+      "equity": 8974.363
     }
   ],
   "events": [
@@ -5595,32 +5635,32 @@
   "markets": {
     "BTC": {
       "status": "READY",
-      "price": 60126.6,
-      "candle": "2026-11-30T01:00:00Z",
+      "price": 59622.5,
+      "candle": "2026-11-30T11:00:00Z",
       "signal": "WAIT"
     },
     "ETH": {
       "status": "READY",
-      "price": 1660.39,
-      "candle": "2026-11-30T01:00:00Z",
+      "price": 1663.44,
+      "candle": "2026-11-30T11:00:00Z",
       "signal": "WAIT"
     },
     "SOL": {
       "status": "READY",
-      "price": 71.43,
-      "candle": "2026-11-30T01:00:00Z",
+      "price": 71.67,
+      "candle": "2026-11-30T11:00:00Z",
       "signal": "WAIT"
     },
     "BNB": {
       "status": "READY",
-      "price": 555.51,
-      "candle": "2026-11-30T01:00:00Z",
+      "price": 552.74,
+      "candle": "2026-11-30T11:00:00Z",
       "signal": "WAIT"
     },
     "HYPE": {
       "status": "READY",
-      "price": 65.51,
-      "candle": "2026-11-30T01:00:00Z",
+      "price": 66.42,
+      "candle": "2026-11-30T11:00:00Z",
       "signal": "WAIT"
     }
   },
@@ -5628,6 +5668,6 @@
   "paused": false,
   "locked": true,
   "lock_reason": "DRAWDOWN",
-  "last_scan": "2026-11-30T01:27:26Z",
-  "last_data": "2026-11-30T01:00:00Z"
+  "last_scan": "2026-11-30T11:39:51Z",
+  "last_data": "2026-11-30T11:00:00Z"
 }
