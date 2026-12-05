@@ -2,8 +2,8 @@
   "name": "TALON",
   "mode": "PAPER ONLY",
   "status": "RISK LOCK",
-  "updated": "2026-12-04T19:07:32Z",
-  "last_data": "2026-12-04T19:00:00Z",
+  "updated": "2026-12-05T01:49:42Z",
+  "last_data": "2026-12-05T01:00:00Z",
   "equity": 8974.36,
   "pnl": -1025.64,
   "cash": 8974.36,
@@ -13,32 +13,32 @@
   "markets": {
     "BTC": {
       "status": "READY",
-      "price": 48941.5,
-      "candle": "2026-12-04T19:00:00Z",
-      "signal": "SHORT"
+      "price": 43937.2,
+      "candle": "2026-12-05T01:00:00Z",
+      "signal": "WAIT"
     },
     "ETH": {
       "status": "READY",
-      "price": 1539.34,
-      "candle": "2026-12-04T19:00:00Z",
+      "price": 1392.71,
+      "candle": "2026-12-05T01:00:00Z",
       "signal": "WAIT"
     },
     "SOL": {
       "status": "READY",
-      "price": 62.35,
-      "candle": "2026-12-04T19:00:00Z",
-      "signal": "SHORT"
+      "price": 56.08,
+      "candle": "2026-12-05T01:00:00Z",
+      "signal": "WAIT"
     },
     "BNB": {
       "status": "READY",
-      "price": 480.82,
-      "candle": "2026-12-04T19:00:00Z",
-      "signal": "SHORT"
+      "price": 425.29,
+      "candle": "2026-12-05T01:00:00Z",
+      "signal": "WAIT"
     },
     "HYPE": {
       "status": "READY",
-      "price": 62.35,
-      "candle": "2026-12-04T19:00:00Z",
+      "price": 59.48,
+      "candle": "2026-12-05T01:00:00Z",
       "signal": "WAIT"
     }
   },
@@ -2599,6 +2599,11 @@
   "errors": {},
   "events": [
     {
+      "at": "2026-12-05T01:00:00Z",
+      "kind": "RISK",
+      "message": "DATA GAP OVER 24 HOURS"
+    },
+    {
       "at": "2026-12-04T19:00:00Z",
       "kind": "RISK",
       "message": "DATA GAP OVER 24 HOURS"
@@ -2742,11 +2747,6 @@
       "at": "2026-11-12T14:00:00Z",
       "kind": "EXIT",
       "message": "PAPER SHORT BNB TARGET"
-    },
-    {
-      "at": "2026-11-12T12:00:00Z",
-      "kind": "ENTRY",
-      "message": "PAPER SHORT BNB"
     }
   ],
   "lock_reason": "DATA GAP OVER 24 HOURS",
