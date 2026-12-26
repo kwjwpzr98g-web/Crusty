@@ -5544,11 +5544,6 @@
   ],
   "events": [
     {
-      "at": "2026-12-05T19:00:00Z",
-      "kind": "RISK",
-      "message": "DATA GAP OVER 24 HOURS"
-    },
-    {
       "at": "2026-12-06T01:00:00Z",
       "kind": "RISK",
       "message": "DATA GAP OVER 24 HOURS"
@@ -5842,37 +5837,42 @@
       "at": "2026-12-26T05:00:00Z",
       "kind": "RISK",
       "message": "DATA GAP OVER 24 HOURS"
+    },
+    {
+      "at": "2026-12-26T13:00:00Z",
+      "kind": "RISK",
+      "message": "DATA GAP OVER 24 HOURS"
     }
   ],
   "markets": {
     "BTC": {
       "status": "READY",
-      "price": 49052.6,
-      "candle": "2026-12-26T05:00:00Z",
+      "price": 49209.2,
+      "candle": "2026-12-26T13:00:00Z",
       "signal": "WAIT"
     },
     "ETH": {
       "status": "READY",
-      "price": 1560.12,
-      "candle": "2026-12-26T05:00:00Z",
+      "price": 1572.3,
+      "candle": "2026-12-26T13:00:00Z",
       "signal": "WAIT"
     },
     "SOL": {
       "status": "READY",
-      "price": 59.86,
-      "candle": "2026-12-26T05:00:00Z",
+      "price": 59.96,
+      "candle": "2026-12-26T13:00:00Z",
       "signal": "WAIT"
     },
     "BNB": {
       "status": "READY",
-      "price": 460.84,
-      "candle": "2026-12-26T05:00:00Z",
+      "price": 465.61,
+      "candle": "2026-12-26T13:00:00Z",
       "signal": "WAIT"
     },
     "HYPE": {
       "status": "READY",
-      "price": 68.75,
-      "candle": "2026-12-26T05:00:00Z",
+      "price": 69.21,
+      "candle": "2026-12-26T13:00:00Z",
       "signal": "WAIT"
     }
   },
@@ -5880,6 +5880,6 @@
   "paused": false,
   "locked": true,
   "lock_reason": "DATA GAP OVER 24 HOURS",
-  "last_scan": "2026-12-26T05:57:26Z",
-  "last_data": "2026-12-26T05:00:00Z"
+  "last_scan": "2026-12-26T13:10:38Z",
+  "last_data": "2026-12-26T13:00:00Z"
 }
